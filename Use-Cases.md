@@ -1,0 +1,1 @@
+The 3D Change Detection Plugin (3DCD) is designed to handle various different scenarios and use-cases, the only limitation is the imagination of the user, that said, here are a few example use cases for the Plugin:
