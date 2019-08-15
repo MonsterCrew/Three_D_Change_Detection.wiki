@@ -1,4 +1,3 @@
-<div style="text-align: justify">
 Welcome to the Three_D_Change_Detection wiki!
 
 This wiki is meant as a guide on the intended use of the plugin and explains the features. The plugin was developed as a student project by the students of the Masters in Geospatial Technologies program, any help or feedback is highly appreciated and encouraged.
