@@ -1,6 +1,6 @@
 Welcome to the Three_D_Change_Detection wiki!
 
-This wiki is meant as a guide on the intended use of the plugin and explains the features. The plugin was developed as a student project by the students of the Masters in Geospatial Technologies program, any help or feedback is highly appreciated and encouraged.
+<div style="text-align: justify">This wiki is meant as a guide on the intended use of the plugin and explains the features. The plugin was developed as a student project by the students of the Masters in Geospatial Technologies program, any help or feedback is highly appreciated and encouraged.</div>
 
 The group responsible for the project consists of: <br/> [Jordan Bates](https://github.com/jsbates) <br/> [Tanmoy Chakraborty](https://github.com/TanmoyCh) & <br/> [Muhammad Hasan Mustafa](https://github.com/hasan9206)
 
